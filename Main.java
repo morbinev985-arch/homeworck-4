@@ -1,3 +1,4 @@
+
 public class Main {
     public static void main(String[] args) {
 
@@ -82,7 +83,7 @@ public class Main {
             System.out.println("Максимальное число равное " + three);
         } else if (three > one && three > two) {
             System.out.println("Максимальное число равное " + three);
-
+            System.out.println("end");
         }
     }
 }
