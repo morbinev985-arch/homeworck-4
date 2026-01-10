@@ -1,3 +1,4 @@
+
 public class Main {
     public static void main(String[] args) {
 
@@ -41,35 +42,30 @@ public class Main {
         }
         System.out.println("Задание 5 ");
 
-        int ageFromLessThan5 = 4;
-        if (ageFromLessThan5 < 5) {
-            System.out.println("Если возраст  ребенка равен " + ageFromLessThan5 + ", то  он не может кататься на аттракционе.");
+        int age1 = 3;
+        if (age1 < 5) {
+            System.out.println("Если возраст ребенка равен " + age1 + ", то ему нельзя кататься на аттракционе");
+        } else if (age1 <= 14) {
+            System.out.println("Если возраст ребенка равен " + age1 + ", то ему можно кататься на аттракционе в сопровождении взрослого");
         } else {
-            System.out.println("Если больше 5 лет, то может каталься на аттракционев в присутвствии взрослого");
-        }
-        int ageFrom5To14 = 6;
-        if (ageFrom5To14 > 5 && ageFrom5To14 < 14) {
-            System.out.println("Если возраст  ребенка равен " + ageFrom5To14 + ", то  он   может кататься на аттракционе в сопровождении  взрослого.");
-        } else {
-            System.out.println("Если больше 14 лет, то может кататься без  сопровождения взрослого");
-        }
-        int ageFromMoreThan14 = 14;
-        if (ageFromMoreThan14 >= 14) {
-            System.out.println("Если возраст  ребенка равен " + ageFromMoreThan14 + ", то  он   может кататься на " +
-                    "аттракционе  без  сопровождения взрослого.");
-        } else {
-            System.out.println("Если меньше 14 лет, то может кататься, но в  сопровождении взрослого ");
+            System.out.println("Если возраст ребенка равен " + age1 + ", то ему можно кататься на аттракционе без сопровождения взрослого");
         }
         System.out.println("Задание 6 ");
 
-        int place = 5;
-        if (place > 60) {
-            System.out.println(" место стоячее ");
-        }
-        else if (place < 60) {
-            System.out.println(" место сидячее ");
+        int capacity = 102;
+        int seatedSeats = 60;
+        int currentPassengers = 103;
+
+        if (currentPassengers < capacity) {
+            int standingPlaces = capacity - seatedSeats;
+
+            if (currentPassengers < seatedSeats) {
+                System.out.println("Есть сидячие места");
+            } else {
+                System.out.println("Все сидячие места заняты, есть стоячие");
+            }
         } else {
-            System.out.println(" вагон уже полностью забит ");
+            System.out.println("Вагон полностью забит");
         }
         System.out.println("Задание 7 ");
 
@@ -80,9 +76,9 @@ public class Main {
             System.out.println("Максимальное число равное " + one);
         } else if (two > one && two > three) {
             System.out.println("Максимальное число равное " + three);
-        } else if (three > one && three > two) {
+        } else {
             System.out.println("Максимальное число равное " + three);
-
+            System.out.println("end");
         }
     }
 }
